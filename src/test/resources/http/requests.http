@@ -1,0 +1,26 @@
+### Create author
+POST http://localhost:8080/authors
+Content-Type: application/json
+
+{
+  "name": "Božena",
+  "surname": "Němcová",
+  "birthDate": "1933-10-08"
+}
+
+### Create book
+POST http://localhost:8080/books
+Content-Type: application/json
+
+{
+  "name": "Duna II",
+  "authorId": "860d3dbf-c3cf-486e-81bb-d8785b5d2024",
+  "year": 1968
+}
+
+### Get all authors
+GET http://localhost:8080/authors
+
+### Get book
+GET http://localhost:8080/books/5c0579e4-e65d-4aad-8ad4-c979823dee18
+

@@ -1,0 +1,12 @@
+target/
+data/
+.idea/
+.git/
+.gitignore
+*.iml
+*.iws
+*.ipr
+.mvn/
+mvnw
+mvnw.cmd
+HELP.md
